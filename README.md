@@ -4,7 +4,7 @@
 
 EuroAlpaca is a task-preserving localization pipeline for creating instruction-following data in 50 European languages and language varieties from an English Alpaca-style source dataset. Instead of translating every field literally, the pipeline identifies language-dependent tasks, chooses between translation and target-language localization, and validates the resulting samples for coherence.
 
-The method is described in [*EuroAlpaca: Task-Preserving Localisation of Instruction Data for European Languages*](https://arxiv.org/abs/2609.05043), accepted at the INLG 2026 conference. The companion [European IFEval](https://github.com/Telefonica-Scientific-Research/european-ifeval) repository contains the separate multilingual instruction-following benchmark used for evaluation.
+The method is described in [*EuroAlpaca: Task-Preserving Localisation of Instruction Data for European Languages*](https://aclanthology.org/2026.inlg-long.38/), published in the proceedings of INLG 2026 ([PDF](https://aclanthology.org/2026.inlg-long.38.pdf)). The companion [European IFEval](https://github.com/Telefonica-Scientific-Research/european-ifeval) repository contains the separate multilingual instruction-following benchmark used for evaluation.
 
 <br clear="right">
 
@@ -356,3 +356,25 @@ license](https://github.com/gururise/AlpacaDataCleaned/blob/main/DATA_LICENSE).
 It is downloaded separately and is not included in this repository. The Apache
 2.0 license applies only to the EuroAlpaca source code. Alpaca Cleaned and
 datasets derived from it remain subject to the upstream dataset terms.
+
+## Citation
+
+```bibtex
+@inproceedings{sant-etal-2026-euroalpaca,
+    title = "{E}uro{A}lpaca: Task-Preserving Localisation of Instruction Data for {E}uropean Languages",
+    author = "Sant, Aleix  and
+      Luque, Jordi  and
+      Escolano, Carlos",
+    editor = "Chen, Guanyi  and
+      Perez-Beltrachini, Laura  and
+      van Miltenburg, Emiel",
+    booktitle = "Proceedings of the 19th International Natural Language Generation Conference: Long Papers",
+    month = oct,
+    year = "2026",
+    address = "Utrecht, The Netherlands",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.inlg-long.38/",
+    pages = "670--697",
+    ISBN = "979-8-89176-498-9"
+}
+```
